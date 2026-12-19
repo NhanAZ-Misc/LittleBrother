@@ -24,11 +24,11 @@ declare(strict_types=1);
 
 namespace Nicholass003\LittleBrother\Protocol\Translator\Runtime;
 
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Data\Type\Inventory\CreativeGroupEntry;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Data\Type\Inventory\CreativeItemEntry;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Data\Type\ItemStack;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Packet\CreativeContentPacket;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Packet\Packet;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Data\Type\Inventory\CreativeGroupEntry;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Data\Type\Inventory\CreativeItemEntry;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Data\Type\ItemStack;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Packet\CreativeContentPacket;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Packet\Packet;
 use function assert;
 
 class CreativeContentTranslationHandler extends RuntimeIdTranslationHandler{

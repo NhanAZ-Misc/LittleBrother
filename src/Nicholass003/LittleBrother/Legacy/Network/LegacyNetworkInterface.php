@@ -24,12 +24,12 @@ declare(strict_types=1);
 
 namespace Nicholass003\LittleBrother\Legacy\Network;
 
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Axiom;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Codec\LegacyFraming;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Packet\Legacy\DisconnectPacket;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Packet\Legacy\LoginPacket;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Packet\Packet;
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Version\ProtocolVersion;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Axiom;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Codec\LegacyFraming;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Packet\Legacy\DisconnectPacket;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Packet\Legacy\LoginPacket;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Packet\Packet;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Version\ProtocolVersion;
 use Nicholass003\LittleBrother\Legacy\Action\Chat;
 use Nicholass003\LittleBrother\Legacy\Action\Crafting;
 use Nicholass003\LittleBrother\Legacy\Action\Interaction;

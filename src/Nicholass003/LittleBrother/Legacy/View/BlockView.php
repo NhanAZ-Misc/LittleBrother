@@ -24,7 +24,7 @@ declare(strict_types=1);
 
 namespace Nicholass003\LittleBrother\Legacy\View;
 
-use Nicholass003\LittleBrother\libs\_46ad321de306d6f7\Nicholass003\Axiom\Packet\Legacy\UpdateBlockPacket;
+use Nicholass003\LittleBrother\libs\_8d7d79c4b1e2e98b\Nicholass003\Axiom\Packet\Legacy\UpdateBlockPacket;
 use Nicholass003\LittleBrother\Legacy\Session\Connection;
 use Nicholass003\LittleBrother\Legacy\World\BlockMapper;
 use Nicholass003\LittleBrother\Legacy\World\TerrainSerializer;
